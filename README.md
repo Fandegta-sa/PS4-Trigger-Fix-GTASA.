@@ -1,1 +1,1 @@
-# PS4-Trigger-Fix-GTASA.
+# PS4-Trigger-Fix-GTASA
